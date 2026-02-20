@@ -1,8 +1,4 @@
-<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Yousef%20El-Basuony&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Computer%20Science%20Student%20%7C%20Mobile%20%26%20Backend%20Developer&descAlignY=55&descSize=16" width="100%"/>
-
-</div>
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=6AD3F7&center=true&vCenter=true&width=600&lines=Hi+there!+I'm+Yousef+%F0%9F%91%8B;Computer+Science+Student+%F0%9F%8E%93;Mobile+%26+Backend+Developer+%F0%9F%9A%80;Kotlin+%7C+Java+%7C+C%23+Enthusiast+%F0%9F%92%BB;Always+learning+%2C+always+building+%F0%9F%94%A5" alt="Typing SVG" />
@@ -69,10 +65,6 @@ object YousefElBasuony {
 
 ## 📊 GitHub Stats
 
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=YousefEl-Basuony&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YousefEl-Basuony&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
-</div>
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=YousefEl-Basuony&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak"/>
