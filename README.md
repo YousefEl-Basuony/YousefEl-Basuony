@@ -1,7 +1,8 @@
-<!-- Typing SVG: Name & Roles appearing and disappearing -->
+<h1 align="center">Yousef Mohamed El-Basuony</h1>
+
 <p align="center">
   <a href="https://yousef-el-basuony.web.app/">
-    <img src="https://readme-typing-svg.demolab.com?lines=Yousef+Mohamed+El-Basuony;Software+Engineer+%7C+Mobile%2C+Backend+%26+AI;DEPI+Instructor+%26+Coach+(Rounds+4+%26+5);Top+3+%E2%80%94+Creative+Mansoura+Hackathon;2nd+Place+%E2%80%94+Technical+Gates+2025+(Backend)&font=Fira+Code&center=true&width=700&height=55&color=f75c7e&vCenter=true&size=24&duration=3000&pause=900" alt="Yousef El-Basuony Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?lines=Software+Engineer+%7C+Mobile%2C+Backend+%26+AI;DEPI+Instructor+%26+Coach+(Rounds+4+%26+5);Top+3+%E2%80%94+Creative+Mansoura+Hackathon;2nd+Place+%E2%80%94+Technical+Gates+2025+(Backend);Building+Scalable+Systems+%26+Mobile+Apps&font=Fira+Code&center=true&width=700&height=48&color=00E5FF&vCenter=true&size=21&duration=3000&pause=900" alt="Animated Roles" />
   </a>
 </p>
 
@@ -13,23 +14,28 @@
 
 ---
 
-## 📫 Let's Connect :
+## 🛠 Tech Stack
 
-<p align="left">
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=kotlin,dart,flutter,python,nodejs,cs,dotnet,fastapi,nextjs,firebase,mysql,postgres,git,github,androidstudio,vscode&perline=8" alt="Tech Stack" />
+</div>
+
+---
+
+## 📫 Let's Connect
+
+<p align="center">
   <a href="https://yousef-el-basuony.web.app/" target="_blank">
     <img src="https://img.shields.io/badge/Live-Portfolio-00E5FF?style=for-the-badge&logo=firebase&logoColor=060b18&labelColor=0e1630" />
   </a>
   <a href="https://www.linkedin.com/in/yousef-el-basuony/" target="_blank">
-    <img src="https://img.shields.io/badge/Connect_on-LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A66C2" />
+    <img src="https://img.shields.io/badge/Connect_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0e1630" />
   </a>
   <a href="https://x.com/YousefElbasouny" target="_blank">
-    <img src="https://img.shields.io/badge/Follow_on-X-181717?style=for-the-badge&logo=x&logoColor=white&labelColor=333333" />
-  </a>
-  <a href="https://github.com/YousefEl-Basuony" target="_blank">
-    <img src="https://img.shields.io/badge/View_on-GitHub-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=333333" />
+    <img src="https://img.shields.io/badge/Follow_on-X-00E5FF?style=for-the-badge&logo=x&logoColor=white&labelColor=0e1630" />
   </a>
   <a href="mailto:youssefmohamedelbasouny@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email_me-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=E94B3C" />
+    <img src="https://img.shields.io/badge/Email_me-Gmail-14B8A6?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0e1630" />
   </a>
 </p>
 
@@ -48,54 +54,18 @@
 
 ---
 
-## 🛠 Tech Stack
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=kotlin" height="40" alt="kotlin" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=dart" height="40" alt="dart" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=flutter" height="40" alt="flutter" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=python" height="40" alt="python" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nodejs" height="40" alt="nodejs" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=cs" height="40" alt="csharp" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=dotnet" height="40" alt="dotnet" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=fastapi" height="40" alt="fastapi" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nextjs" height="40" alt="nextjs" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=firebase" height="40" alt="firebase" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=mysql" height="40" alt="mysql" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=postgres" height="40" alt="postgres" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=git" height="40" alt="git" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=github" height="40" alt="github" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=androidstudio" height="40" alt="android studio" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=vscode" height="40" alt="vscode" />
-</div>
-
----
-
-## 📊 GitHub Stats
+## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YousefEl-Basuony&theme=radical" alt="GitHub Streak" />
-  <img src="https://github-readme-stats.vercel.app/api?username=YousefEl-Basuony&show_icons=true&theme=radical" alt="Yousef's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=YousefEl-Basuony&show_icons=true&bg_color=0d1117&title_color=00e5ff&icon_color=14b8a6&text_color=cbd5e1&border_color=1e293b" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YousefEl-Basuony&layout=compact&bg_color=0d1117&title_color=00e5ff&text_color=cbd5e1&border_color=1e293b" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=YousefEl-Basuony&theme=radical" alt="Top Languages by Repo" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=YousefEl-Basuony&theme=radical" alt="Top Languages by Commit" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YousefEl-Basuony&theme=radical" alt="Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=YousefEl-Basuony&theme=radical&utcOffset=2" alt="Commits (UTC +2.00)" />
+  <img src="https://streak-stats.demolab.com?user=YousefEl-Basuony&background=0d1117&border=1e293b&stroke=1e293b&ring=00e5ff&fire=14b8a6&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=00e5ff&sideLabels=94a3b8&dates=64748b" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YousefEl-Basuony&theme=tokyonight" alt="Profile Summary Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=YousefEl-Basuony&theme=tokyonight&utcOffset=2" alt="Productive Time" />
 </p>
