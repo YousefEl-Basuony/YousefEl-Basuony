@@ -1,4 +1,6 @@
-<h1 align="center">Yousef Mohamed El-Basuony</h1>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:060b18,50:0d9488,100:00e5ff&height=160&section=header&text=Yousef%20El-Basuony&fontSize=44&fontColor=ffffff&fontAlignY=38" width="100%" alt="Yousef El-Basuony" />
+</p>
 
 <p align="center">
   <a href="https://yousef-el-basuony.web.app/">
