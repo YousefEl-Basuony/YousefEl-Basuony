@@ -11,7 +11,6 @@
 - 💻 I'm a **Software Engineer**, building **Mobile Apps** (Kotlin / Jetpack Compose & Flutter), **Backend Systems** (Node.js, Python / FastAPI, C# .NET), and **AI Multi-Agent Architectures**.
 - 🎓 **Freelance Instructor & Coach at DEPI** (Rounds 4 & 5), mentoring developers in software engineering, freelancing, and real-world project delivery.
 - 🏆 **Top 3 — Creative Mansoura Hackathon** (Orange Digital Center × Creativa) with *Team NeuroX* for **Materna AI — CDSS**.
-- 🥈 **2nd Place — Technical Gates 2025** (Backend Track).
 - 🧩 Passionate about **System Design, Clean Architecture, and Practical Impact**.
 
 ---
