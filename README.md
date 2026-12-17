@@ -57,14 +57,6 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=YousefEl-Basuony&theme=tokyonight&hide_border=true&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF" alt="GitHub Streak" />
 </div>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YousefEl-Basuony&theme=tokyo-night&hide_border=true&color=00E5FF&line=00E5FF&point=FFFFFF" width="100%" alt="GitHub Activity Graph" />
-</div>
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=YousefEl-Basuony&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" alt="GitHub Trophies" />
-</div>
-
 ---
 
 <div align="center">
