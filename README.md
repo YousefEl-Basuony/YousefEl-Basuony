@@ -1,7 +1,6 @@
 <div align="center">
 
-<!-- Animated Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:060b18,50:0d9488,100:00e5ff&height=170&section=header&text=Yousef%20El-Basuony&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Mobile%2C%20Backend%20%26%20AI%20%7C%20DEPI%20Instructor&descAlignY=62&descSize=16" width="100%" />
+<h1 align="center">Hi, I'm Yousef El-Basuony 👋</h1>
 
 <!-- Animated Typing SVG -->
 <a href="https://yousef-el-basuony.web.app/">
